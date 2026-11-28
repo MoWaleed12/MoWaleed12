@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Mohamed, an engineering student from Egypt with a thing for understanding how things work — especially when they involve electronics, computers, physics, or materials.
+I'm Mohamed, a Technical High School student from Egypt with a thing for understanding how things work — especially when they involve electronics, computers, physics, or materials.
 
 I like building things, experimenting with hardware, and going down rabbit holes whenever something catches my attention. Sometimes that means working with a microcontroller, sometimes it's figuring out why a graphics card behaves the way it does, and sometimes it's exploring the physics behind materials that could shape future technologies.
 
